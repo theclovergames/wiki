@@ -95,11 +95,13 @@ Sont bloqués pour les joueurs : les conteneurs, le craft, la réparation et la 
 
 | Action          | Gain                                                                        |
 | --------------- | --------------------------------------------------------------------------- |
-| **Élimination** | 15 XP + remplissage de 5 emplacements vides avec des soupes                 |
-| **Assistance**  | 5 XP : nécessite au moins 4 points de dégâts dans les 10 dernières secondes |
+| **Élimination** | 15 XP + 40 pièces + remplissage de 5 emplacements vides avec des soupes     |
+| **Assistance**  | 5 XP + 10 pièces : nécessite au moins 4 points de dégâts dans les 10 dernières secondes |
+
+Les pièces des éliminations et des assistances sont plafonnées à **3 000 par jour**. Voir [Crédits et pièces](../le-serveur/credits-economie.md#gagner-des-pieces).
 
 {% hint style="info" %}
-**Anti-farm** : éliminer le même joueur ne rapporte plus rien pendant **300 secondes**. L'XP de kill, le remplissage en soupes et l'XP d'assistance sont coupés. Se tuer en boucle entre amis ne fonctionne pas.
+**Anti-farm** : éliminer le même joueur ne rapporte plus rien pendant **300 secondes**. L'XP de kill, les pièces, le remplissage en soupes et l'XP d'assistance sont coupés. Se tuer en boucle entre amis ne fonctionne pas.
 {% endhint %}
 
 ### Les primes
@@ -114,9 +116,9 @@ Sa valeur : `20 + 5 × (série − 5)` XP, **plafonnée à 75 XP**. Elle revient
 
 ## 📋 Contrats
 
-Cinq contrats sont disponibles : **trois quotidiens et deux hebdomadaires**. Ils récompensent directement en **pièces**. Voir [Pièces](../le-serveur/credits-economie.md).
+Les contrats font désormais partie du [passe de saison](../le-serveur/passe-de-saison.md) : ce sont des quêtes PvPSoup (éliminations, assistances, soupes, primes) qui rapportent de l'**XP de passe**, et non plus des pièces. Chaque joueur reçoit ses propres quêtes, tirées parmi celles de tout le réseau : une quête PvPSoup n'est donc pas garantie chaque jour.
 
-`/pvpsoup contracts` pour les consulter.
+`/pvpsoup contracts` ouvre le passe.
 
 {% hint style="info" %}
 Il n'existe **aucune monnaie propre à PvPSoup**. Tout passe par les pièces du réseau.
@@ -140,7 +142,7 @@ Une saison dure **30 jours**. Consultez `/pvpsoup season` pour voir la saison en
 
 Chaque saison a son propre classement de kills. Vos statistiques all-time ne sont **jamais** remises à zéro par un changement de saison.
 
-À la clôture, les **10 premiers** reçoivent des pièces.
+À la clôture, les **10 premiers** reçoivent des pièces : 10 000 pour le premier, 5 000 pour le deuxième, 2 500 pour le troisième et 500 de la 4ᵉ à la 10ᵉ place.
 
 | Commande                | Effet                                                                |
 | ----------------------- | -------------------------------------------------------------------- |
@@ -169,7 +171,7 @@ Deux tableaux muraux s'ajoutent au podium : **Top Morts** et **Top Temps de jeu*
 | `/pvpsoup spawn`                 | Retour à la safezone (5 s de canalisation)     |
 | `/pvpsoup stats [joueur]`        | Vos statistiques, ou celles d'un autre joueur  |
 | `/pvpsoup top [métrique] [page]` | Classements                                    |
-| `/pvpsoup contracts`             | Vos contrats quotidiens et hebdomadaires       |
+| `/pvpsoup contracts`             | Ouvre le passe de saison et ses quêtes         |
 | `/pvpsoup season [claim]`        | Saison en cours et réclamation des récompenses |
 
 ## 💡 Bon à savoir

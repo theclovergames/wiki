@@ -103,14 +103,14 @@ Une faille de **sécurité** (accès à des données, contournement de permissio
 
 ## 🧾 Problème d'achat ou de pièces
 
-Pour une commande non livrée, un débit incorrect ou un solde de pièces erroné, ouvrez un ticket avec :
+Pour une commande non livrée, un débit incorrect ou un solde de crédits ou de pièces erroné, ouvrez un ticket avec :
 
 - votre pseudo Minecraft ;
 - la date de l'achat et le montant ;
 - la référence de commande reçue par e-mail ;
 - une capture de la confirmation de paiement.
 
-Chaque mouvement de pièces est enregistré dans un journal consultable par le staff : une erreur de livraison peut donc être retrouvée et corrigée.
+Chaque mouvement de crédits et de pièces est enregistré dans un journal consultable par le staff : une erreur de livraison peut donc être retrouvée et corrigée.
 
 ## 📦 Perte d'objet
 

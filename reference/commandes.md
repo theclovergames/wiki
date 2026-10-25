@@ -29,7 +29,7 @@ Perdu ? `/help` en jeu donne l'aide contextuelle par catégories, et `/rules` ra
 | `/replays` | | Vos parties enregistrées, tous modes confondus |
 
 {% hint style="warning" %}
-Le temps passé en **AFK ne rapporte aucune pièce** et suspend votre progression. Voir [Pièces](../le-serveur/credits-economie.md#gagner-des-pieces).
+Le temps passé en **AFK** suspend votre progression et ne rapporte aucune pièce, sauf dans la **zone AFK du Lobby** : 60 pièces par heure, 6 heures par jour au plus. Voir [Crédits et pièces](../le-serveur/credits-economie.md#gagner-des-pieces).
 {% endhint %}
 
 `/back` n'est disponible que sur le **Créatif**, et le sera sur la **Survie** à son ouverture. Les modes de combat en sont exclus : revenir sur le lieu de sa mort y serait un avantage de jeu.
@@ -92,18 +92,21 @@ Dans le lobby et aux abords du spawn, un **clic droit sur un joueur** ouvre son 
 
 | Commande | Alias | Effet |
 | --- | --- | --- |
-| `/balance` | `/bal`, `/money` | Votre solde de pièces |
-| `/balance <joueur>` | | Solde d'un autre joueur |
-| `/pay <joueur> <montant>` | | Transfère des pièces |
-| `/shop` | | Ouvre la boutique en jeu |
+| `/balance` | `/bal`, `/money` | Vos deux soldes : crédits et pièces |
+| `/credits` | `/credit` | Vos deux soldes, comme `/balance` |
+| `/balance <joueur>` | | Soldes d'un autre joueur |
+| `/pay <joueur> <montant>` | | Transfère des **pièces**, 50 000 par jour au plus. Les crédits ne se transfèrent pas |
+| `/shop` | | Ouvre la boutique en jeu : chaque article se paie en crédits ou en pièces |
 
 {% hint style="danger" %}
 `/pay` est immédiat et définitif. Vérifiez le pseudo et le montant.
 {% endhint %}
 
+Les deux monnaies sont expliquées sur [Crédits et pièces](../le-serveur/credits-economie.md).
+
 ## 🪙 Coinflip
 
-Le Coinflip se mise en **pièces**, celles que vous gagnez en jouant.
+Le Coinflip se mise en **pièces**, celles que vous gagnez en jouant, jamais en crédits.
 
 | Commande | Effet |
 | --- | --- |
@@ -115,7 +118,7 @@ Le Coinflip se mise en **pièces**, celles que vous gagnez en jouant.
 | `/coinflip stats` | Portefeuille et statistiques |
 | `/coinflip verifier <id>` | Vérifie le tirage d'un duel passé |
 
-La mise va de **1 à 10 pièces**, avec une perte maximale de 20 pièces par jour. 5 % du pot sont détruits à chaque duel : le Coinflip ne crée jamais de pièces.
+La mise va de **100 à 1 000 pièces**, avec une perte maximale de 2 000 pièces par jour. 5 % du pot sont détruits à chaque duel : le Coinflip ne crée jamais de pièces.
 
 Tous les détails sont sur [Coinflip](../le-serveur/coinflip.md).
 
@@ -125,7 +128,8 @@ Tous les détails sont sur [Coinflip](../le-serveur/coinflip.md).
 | --- | --- | --- |
 | `/leveling` | | Vos niveaux, votre XP et vos récompenses |
 | `/leveling booster` | | Votre stock de boosters d'XP, et leur activation |
-| `/challenges` | | Défis quotidiens et hebdomadaires |
+| `/passe` | `/defis`, `/challenges`, `/bp` | [Passe de saison](../le-serveur/passe-de-saison.md) : quêtes du jour et de la semaine, paliers à réclamer |
+| `/succes` | `/achievements`, `/exploits` | Vos [succès](../le-serveur/succes.md) par mode |
 | `/playtime` | `/tempsdejeu` | Votre temps de jeu et vos paliers |
 | `/tempsdejeu boutique` | `/playtime shop` | Boutique fidélité : offres débloquées par le temps de jeu et les votes |
 | `/vote` | | Sites de vote, paliers et classement |
@@ -185,7 +189,7 @@ Chaque jouet a son propre **temps de recharge**, cinq secondes en général. Pen
 | `/pvpsoup spawn` | Retour à la safezone (5 s de canalisation) |
 | `/pvpsoup stats [joueur]` | Statistiques |
 | `/pvpsoup top [métrique] [page]` | Classements |
-| `/pvpsoup contracts` | Contrats quotidiens et hebdomadaires |
+| `/pvpsoup contracts` | Ouvre le passe de saison et ses quêtes |
 | `/pvpsoup season [claim]` | Saison en cours et récompenses |
 
 Tous les détails sont sur [PvPSoup](../jouer/pvpsoup.md).
@@ -225,7 +229,7 @@ Mode **ouvert**, et encore en développement comme le reste du serveur. Voir [Sk
 | `/skypvp spawn` | | Retour à la safezone (5 s de canalisation) |
 | `/skypvp stats [joueur]` | | Statistiques |
 | `/skypvp top [métrique] [page]` | | Classements |
-| `/skypvp contracts` | | Contrats quotidiens et hebdomadaires |
+| `/skypvp contracts` | | Ouvre le passe de saison et ses quêtes |
 | `/skypvp season [claim]` | | Saison en cours et récompenses |
 
 ## 🛏️ BedWars

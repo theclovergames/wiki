@@ -6,17 +6,21 @@ description: Les grades joueur, communautaires et staff de Clover Games, et ce q
 
 ## 👑 Grades joueur
 
-Les grades joueur s'obtiennent sur la [boutique](https://clovergames.fr/shop), en euros. Ils sont **permanents** et cumulatifs : chaque grade conserve les avantages du précédent.
+Les grades joueur s'obtiennent sur la [boutique](https://clovergames.fr/shop) ou en jeu avec `/shop`, rayon **Grades**. Sur le site, ils se paient par carte, en **crédits** ou en **pièces** ; en jeu, en crédits ou en pièces. Ils sont **permanents** et cumulatifs : chaque grade conserve les avantages du précédent.
 
-| Grade | Prix |
-| --- | ---: |
-| **VIP** | 4,99 € |
-| **Prestige** | 12,99 € |
-| **Légende** | 19,99 € |
-| **Divin** | 34,99 € |
+| Grade | Crédits | Valeur | Pièces |
+| --- | ---: | ---: | ---: |
+| **VIP** | 499 | 4,99 € | 49 900 |
+| **Prestige** | 1 299 | 12,99 € | 129 900 |
+| **Légende** | 1 999 | 19,99 € | 199 900 |
+| **Divin** | 3 499 | 34,99 € | 349 900 |
 
 {% hint style="info" %}
-Un grade ne s'achète **pas** en pièces : c'est le seul endroit de la boutique où les pièces ne servent à rien. Elles achètent l'apparence et le confort, jamais le statut.
+**Un grade peut se gagner en jouant.** Son prix en pièces est cent fois son prix en crédits : le VIP représente une cinquantaine d'heures de jeu actif. Voir [Crédits et pièces](credits-economie.md).
+{% endhint %}
+
+{% hint style="info" %}
+**Un grade ne rapporte aucune monnaie.** Ni crédits ni pièces, ni chaque mois ni ponctuellement.
 {% endhint %}
 
 {% hint style="success" %}

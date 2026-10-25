@@ -16,7 +16,9 @@
 
 ## Progression et achats
 
-* [Pièces et économie](le-serveur/credits-economie.md)
+* [Crédits et pièces](le-serveur/credits-economie.md)
+* [Passe de saison](le-serveur/passe-de-saison.md)
+* [Succès](le-serveur/succes.md)
 * [Votes et récompenses](le-serveur/votes-et-recompenses.md)
 * [Rangs et grades](le-serveur/rangs-et-grades.md)
 * [Coinflip](le-serveur/coinflip.md)

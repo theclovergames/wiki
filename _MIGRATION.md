@@ -2,6 +2,8 @@
 
 > **Archive interne, non destinée au wiki public.** Ce plan décrit la migration initiale de 2026. Ses chiffres, chemins et étapes sont historiques : le sommaire actuel est dans [SUMMARY.md](SUMMARY.md), et les pages de ce dossier font foi pour leur contenu. Ne pas utiliser ce plan comme liste de tâches ou preuve d'un déploiement.
 
+> **Dépassé par la séparation des monnaies (chantier du 24 octobre 2026, à partir du déploiement).** Le réseau a de nouveau deux monnaies : les **crédits**, achetés sur la boutique, et les **pièces**, gagnées en jouant. Les défis deviennent le passe de saison (`/passe`, alias `/defis`, `/challenges`) et les succès arrivent (`/succes`). Les lignes « Monnaie » et « `/quetes`, `/niveaux` » du §4 sont donc historiques : voir [Crédits et pièces](le-serveur/credits-economie.md), [Passe de saison](le-serveur/passe-de-saison.md) et [Succès](le-serveur/succes.md).
+
 ## 1. Ce qui change
 
 | | Avant | Après |

@@ -16,7 +16,7 @@ description: Ce qui est jouable aujourd'hui sur Clover Games, et ce qui arrive.
 | [**Créatif**](creatif.md)   | Construction libre sur parcelle de 150 × 150, en mode créatif, sans monstres ni PvP, et pêche récompensée au spawn. |
 
 {% hint style="success" %}
-Tout est accessible dès votre première connexion. Aucun mode ne demande d'achat pour être joué. Voir [Pièces](../le-serveur/credits-economie.md).
+Tout est accessible dès votre première connexion. Aucun mode ne demande d'achat pour être joué. Voir [Crédits et pièces](../le-serveur/credits-economie.md).
 {% endhint %}
 
 Le **[Coinflip](../le-serveur/coinflip.md)**, un duel à pile ou face entre joueurs, est également disponible partout sur le réseau.
@@ -65,10 +65,11 @@ Ces systèmes vous suivent d'un mode à l'autre :
 
 | Système                  | Ce que ça fait                                                                               |
 | ------------------------ | -------------------------------------------------------------------------------------------- |
-| **Pièces**               | Monnaie unique du réseau : [en savoir plus](../le-serveur/credits-economie.md)               |
+| **Crédits et pièces**    | Crédits achetés sur la boutique, pièces gagnées en jouant : [en savoir plus](../le-serveur/credits-economie.md) |
 | **Niveaux**              | XP et récompenses de progression. Débloquent les kits PvPSoup.                           |
 | **Boosters d'XP**        | Multiplient l'XP gagnée partout, pendant une durée limitée : [en savoir plus](../le-serveur/credits-economie.md#boosters-dxp) |
-| **Défis**                | Objectifs quotidiens et hebdomadaires                                                        |
+| **Passe de saison**      | Quêtes du jour et de la semaine, paliers de récompenses : [en savoir plus](../le-serveur/passe-de-saison.md) |
+| **Succès**               | Objectifs à vie dans chaque mode, payés en pièces : [en savoir plus](../le-serveur/succes.md) |
 | **Temps de jeu**         | Paliers et récompenses d'activité                                                            |
 | **Votes**                | Paliers, vote party et classements : [en savoir plus](../le-serveur/votes-et-recompenses.md) |
 | **Amis et groupes**      | Présence et groupes entre les serveurs                                                       |

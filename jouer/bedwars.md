@@ -239,6 +239,8 @@ Comme partout sur le réseau, ces cosmétiques ne changent **rien** à la puissa
 
 ## 🏆 Saisons et progression
 
+Chaque partie terminée rapporte aussi des **pièces** : 50 de participation, 300 pour la victoire, 40 par lit détruit et 20 par élimination finale. Seules les parties jouées jusqu'au bout et retenues par la protection contre les matchs arrangés paient, et la victoire ne paie qu'à partir de 4 joueurs au départ. Un joueur parti avant la fin ne reçoit rien. Voir [Crédits et pièces](../le-serveur/credits-economie.md#gagner-des-pieces).
+
 Une saison dure **huit semaines**.
 
 ### Le prestige compétitif
@@ -257,18 +259,18 @@ L'équipe gagnante prend des points, les autres peuvent en perdre. Plus les équ
 | Prestige | Points minimum | Récompense de saison |
 | --- | ---: | ---: |
 | **Bronze** | 0 | — |
-| **Argent** | 900 | 10 pièces |
-| **Or** | 1 100 | 25 pièces |
-| **Platine** | 1 300 | 50 pièces |
-| **Diamant** | 1 500 | 75 pièces |
-| **Maître** | 1 700 | 100 pièces |
-| **Grand Maître** | 1 900 | 150 pièces |
+| **Argent** | 900 | 1 000 pièces |
+| **Or** | 1 100 | 2 500 pièces |
+| **Platine** | 1 300 | 5 000 pièces |
+| **Diamant** | 1 500 | 7 500 pièces |
+| **Maître** | 1 700 | 10 000 pièces |
+| **Grand Maître** | 1 900 | 15 000 pièces |
 
 Les paliers sont les mêmes qu'en [Practice](practice.md#prestige-competitif), mais les deux prestiges restent séparés. Pendant le placement, votre rang s'affiche **« Placement 4/10 »** et vous n'entrez pas encore au classement. Le score et sa variation sont annoncés dans le chat à la fin de chaque partie qui compte.
 
 ### Fin de saison
 
-À la rotation, le Top 10 est figé et chaque joueur placé reçoit les pièces de son palier final, voir le tableau ci-dessus. Le podium s'y ajoute : **250 pièces** pour le premier, **175** pour le deuxième, **125** pour le troisième et **75** de la 4ᵉ à la 10ᵉ place, avec un cosmétique de champion pour tout le Top 10. Seuls les joueurs ayant terminé leur placement y ont droit. Votre score conserve ensuite la moitié de son écart à 1 000, et le placement recommence. `/bw season` pour réclamer.
+À la rotation, le Top 10 est figé et chaque joueur placé reçoit les pièces de son palier final, voir le tableau ci-dessus. Le podium s'y ajoute : **25 000 pièces** pour le premier, **17 500** pour le deuxième, **12 500** pour le troisième et **7 500** de la 4ᵉ à la 10ᵉ place, avec un cosmétique de champion pour tout le Top 10. Seuls les joueurs ayant terminé leur placement y ont droit. Votre score conserve ensuite la moitié de son écart à 1 000, et le placement recommence. `/bw season` pour réclamer.
 
 `/bw season` affiche le **Top 100** de la saison en cours, par pages de 21 joueurs, avec votre propre rang, votre prestige et votre progression en tête du menu.
 

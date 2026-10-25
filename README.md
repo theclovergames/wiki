@@ -17,7 +17,7 @@ Commencez par [la liste des modes de jeu](jouer/modes-de-jeu.md) pour voir ce qu
 | Rejoindre le réseau | [Se connecter](decouvrir/se-connecter.md) |
 | Choisir une activité | [Modes de jeu](jouer/modes-de-jeu.md) |
 | Comprendre les règles | [Règlement](le-serveur/reglement.md) |
-| Gagner ou dépenser des pièces | [Économie](le-serveur/credits-economie.md) |
+| Gagner des pièces, acheter des crédits | [Crédits et pièces](le-serveur/credits-economie.md) |
 | Gérer votre compte | [Site web](le-serveur/le-site-web.md) et [bot Discord](le-serveur/bot-discord.md) |
 | Retrouver une commande | [Toutes les commandes](reference/commandes.md) |
 | Signaler un problème | [Support et signalements](le-serveur/support-et-signalements.md) |
@@ -39,7 +39,7 @@ Les annonces et le support passent par le Discord. Si le lien court ne fonctionn
 ## Ce que vous trouverez sur le réseau
 
 * Des modes compétitifs et de construction, présentés dans [les modes de jeu](jouer/modes-de-jeu.md).
-* Des pièces et une progression communes à plusieurs activités, détaillées dans [l'économie](le-serveur/credits-economie.md).
+* Des pièces gagnées en jouant et une progression communes à toutes les activités, avec un [passe de saison](le-serveur/passe-de-saison.md) et des [succès](le-serveur/succes.md), détaillées dans [Crédits et pièces](le-serveur/credits-economie.md).
 * Des cosmétiques et familiers sans avantage en combat.
 
 {% hint style="success" %}

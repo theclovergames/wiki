@@ -96,12 +96,16 @@ Plus la prise est rare, plus il faut réussir de clics, plus la zone verte est �
 
 | Rareté | Chance | Clics à réussir | Récompenses possibles |
 | --- | ---: | :---: | --- |
-| Commune | 70 % | 1 | 2 à 6 pièces, ou 5 à 12 XP |
-| Rare | 22 % | 2 | 10 à 25 pièces, 20 à 40 XP, ou une clé commune |
-| Épique | 7 % | 3 | 40 à 80 pièces, une clé rare, ou le familier **Axolotl** |
-| Légendaire | 1 % | 3 | 150 à 300 pièces, ou une clé légendaire |
+| Commune | 70 % | 1 | 200 à 600 pièces, ou 5 à 12 XP |
+| Rare | 22 % | 2 | 1 000 à 2 500 pièces, 20 à 40 XP, ou une clé commune |
+| Épique | 7 % | 3 | 4 000 à 8 000 pièces, une clé rare, ou le familier **Axolotl** |
+| Légendaire | 1 % | 3 | 15 000 à 30 000 pièces, ou une clé légendaire |
 
-Si vous possédez déjà l'Axolotl, vous recevez **100 pièces** à la place. Une prise légendaire est annoncée à tout le serveur.
+Si vous possédez déjà l'Axolotl, vous recevez **10 000 pièces** à la place. Une prise légendaire est annoncée à tout le serveur.
+
+{% hint style="warning" %}
+**La pêche rapporte au plus 3 000 pièces par jour.** Une prise qui dépasse ce plafond n'est payée que du reste. Une prise qui vaut à elle seule plus que le plafond, comme une légendaire, est payée entière, et le plafond du jour est alors atteint.
+{% endhint %}
 
 {% hint style="info" %}
 L'XP gagnée à la pêche compte pour votre **niveau réseau**, et les clés ouvrent les caisses de cosmétiques. La pêche n'est pas encore disponible sur le lobby principal.
@@ -121,7 +125,7 @@ Vous tombez sur une construction problématique ? Ne la signalez pas dans le cha
 
 ## 💡 Bon à savoir
 
-* Vos **pièces, votre niveau et vos cosmétiques** vous suivent sur le Créatif comme partout ailleurs sur le réseau.
+* Vos **crédits, vos pièces, votre niveau et vos cosmétiques** vous suivent sur le Créatif comme partout ailleurs sur le réseau.
 * Le mode créatif du Créatif **ne déborde pas** : les objets que vous y créez restent dans ce monde.
 * `/plot help` liste l'ensemble des commandes disponibles en jeu, y compris celles qui ne figurent pas ici.
 

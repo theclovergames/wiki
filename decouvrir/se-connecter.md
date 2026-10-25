@@ -51,7 +51,7 @@ Pour jouer avec le même compte sur les deux éditions :
 1. liez votre compte **Java** au [site](../le-serveur/le-site-web.md#lier-votre-compte-minecraft), avec `/lier` tapé depuis Java ;
 2. connectez-vous au site avec votre **compte Microsoft**, celui que vous utilisez sur Bedrock.
 
-Vous rejoignez ensuite le serveur depuis Bedrock avec votre compte Java : même pseudo, mêmes pièces, même progression.
+Vous rejoignez ensuite le serveur depuis Bedrock avec votre compte Java : même pseudo, mêmes crédits et mêmes pièces, même progression.
 
 ## 🧩 Mods et clients autorisés
 

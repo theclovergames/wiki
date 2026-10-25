@@ -102,12 +102,12 @@ Votre palier découle directement de vos points : il monte et redescend avec eux
 | Prestige | Points minimum | Récompense de saison |
 | --- | ---: | ---: |
 | **Bronze** | 0 | — |
-| **Argent** | 900 | 10 pièces |
-| **Or** | 1 100 | 20 pièces |
-| **Platine** | 1 300 | 35 pièces |
-| **Diamant** | 1 500 | 50 pièces |
-| **Maître** | 1 700 | 75 pièces |
-| **Grand Maître** | 1 900 | 100 pièces |
+| **Argent** | 900 | 1 000 pièces |
+| **Or** | 1 100 | 2 000 pièces |
+| **Platine** | 1 300 | 3 500 pièces |
+| **Diamant** | 1 500 | 5 000 pièces |
+| **Maître** | 1 700 | 7 500 pièces |
+| **Grand Maître** | 1 900 | 10 000 pièces |
 
 {% hint style="info" %}
 Vous démarrez à 1 000 points, donc en **Prestige Argent** une fois vos placements terminés. Le même prestige s'affiche partout : menus, tableau latéral, `/practice stats` et classement.
@@ -154,7 +154,17 @@ Chaque duel terminé rapporte de l'XP, versée à la fois sur la **progression P
 Le barème est celui de BedWars : 20 points de participation, 20 de plus pour la victoire. Un duel durant bien moins longtemps qu'une partie BedWars, l'XP à la minute y est nettement plus élevée.
 {% endhint %}
 
-Les **bots ne rapportent rien**, volontairement : ils se relancent à volonté et se gagnent sans adversaire réel.
+Les duels rapportent aussi des **pièces** :
+
+| Situation | Pièces |
+| --- | ---: |
+| Victoire classée | 80 |
+| Défaite classée | 20 |
+| Victoire non classée, duel privé ou match de groupe | 25 |
+
+Les victoires non classées paient jusqu'à **40 par jour**, dont 5 contre le même adversaire. Un match classé sans effet sur le prestige, après trois rencontres contre les mêmes adversaires, est payé comme un match non classé. Voir [Crédits et pièces](../le-serveur/credits-economie.md#gagner-des-pieces).
+
+Les **bots ne rapportent rien**, volontairement, ni XP ni pièces : ils se relancent à volonté et se gagnent sans adversaire réel.
 
 ## 🤖 Bots d'entraînement
 

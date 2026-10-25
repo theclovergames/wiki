@@ -7,7 +7,7 @@ description: "Le duel à pile ou face : mises en pièces et tirage vérifiable."
 Le **Coinflip** est un duel à pile ou face entre deux joueurs. Vous publiez une annonce avec une mise, quelqu'un l'accepte, et le tirage désigne le gagnant.
 
 {% hint style="warning" %}
-**On mise de vraies pièces.** Le Coinflip utilise la monnaie du réseau, celle que vous gagnez en jouant. Ce que vous misez, vous pouvez le perdre. Des garde-fous existent (mise plafonnée, limite de perte quotidienne), mais le risque est réel : ne misez que ce que vous acceptez de perdre.
+**On mise de vraies pièces.** Le Coinflip utilise les pièces du réseau, celles que vous gagnez en jouant. Les crédits ne s'y misent jamais. Ce que vous misez, vous pouvez le perdre. Des garde-fous existent (mise plafonnée, limite de perte quotidienne), mais le risque est réel : ne misez que ce que vous acceptez de perdre.
 {% endhint %}
 
 {% hint style="info" %}
@@ -22,9 +22,9 @@ Le **Coinflip** est un duel à pile ou face entre deux joueurs. Vous publiez une
 
 | Règle | Valeur |
 | --- | --- |
-| **Mise minimale** | 1 pièce |
-| **Mise maximale** | 10 pièces, soit dix centimes de valeur boutique |
-| **Perte maximale par jour** | 20 pièces |
+| **Mise minimale** | 100 pièces |
+| **Mise maximale** | 1 000 pièces, soit dix centimes de valeur boutique |
+| **Perte maximale par jour** | 2 000 pièces |
 | **Annonces ouvertes** | 1 seule à la fois par joueur |
 | **Expiration d'une annonce** | 30 minutes, avec remboursement automatique |
 | **Prélèvement sur le pot** | 5 % |
@@ -41,9 +41,9 @@ Les 5 % prélevés sur le pot sont **détruits**, pas redistribués. Un duel ne 
 
 ## 🚫 Les enjeux restent minuscules, volontairement
 
-Les pièces s'achètent en boutique, mais les plafonds du Coinflip sont fixés pour que ça ne change rien : une mise maximale de **10 pièces** représente **dix centimes** de valeur boutique, et la perte maximale d'une journée, vingt centimes.
+Le Coinflip ne se joue qu'en pièces, et les pièces ne s'achètent pas : elles se gagnent en jouant. Les plafonds restent bas : une mise maximale de **1 000 pièces** représente **dix centimes** de valeur boutique, et la perte maximale d'une journée, vingt centimes, soit environ deux heures de jeu.
 
-Arriver avec un gros solde acheté ne sert donc à rien : on ne mise pas plus que les autres, on ne gagne pas plus vite, et une série de victoires ne rapproche d'aucun grade. Le Coinflip est un jeu d'appoint entre joueurs, pas un moyen de s'enrichir, ni d'y perdre quoi que ce soit d'important.
+Arriver avec un gros solde ne sert donc à rien : on ne mise pas plus que les autres, on ne gagne pas plus vite, et une série de victoires ne rapproche d'aucun grade. Le Coinflip est un jeu d'appoint entre joueurs, pas un moyen de s'enrichir, ni d'y perdre quoi que ce soit d'important.
 
 {% hint style="danger" %}
 **Si vous jouez au Coinflip pour vous refaire, arrêtez.** Les 5 % prélevés font que, sur la durée, l'ensemble des joueurs y perd toujours. Une heure de jeu normal rapporte davantage, sans risque.

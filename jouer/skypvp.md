@@ -177,11 +177,13 @@ Sans agresseur, en revanche, une mort ne vous coûte rien : tomber dans le vide 
 
 | Action          | Gain                                                              |
 | --------------- | ----------------------------------------------------------------- |
-| **Élimination** | 15 XP                                                             |
-| **Assistance**  | 5 XP : au moins 4 points de dégâts dans les 10 dernières secondes |
+| **Élimination** | 15 XP + 40 pièces                                                 |
+| **Assistance**  | 5 XP + 10 pièces : au moins 4 points de dégâts dans les 10 dernières secondes |
+
+Les pièces des éliminations et des assistances sont plafonnées à **3 000 par jour**. Voir [Crédits et pièces](../le-serveur/credits-economie.md#gagner-des-pieces).
 
 {% hint style="info" %}
-**Anti-farm** : éliminer le même joueur ne rapporte plus rien pendant **300 secondes**.
+**Anti-farm** : éliminer le même joueur ne rapporte plus rien pendant **300 secondes**, ni XP ni pièces.
 {% endhint %}
 
 ### Ravitaillement après un kill
@@ -196,14 +198,14 @@ Comme en PvPSoup, une série d'éliminations place une **prime** sur votre tête
 
 ## 📋 Contrats
 
-Cinq contrats, récompensés en **pièces**. Voir [Pièces](../le-serveur/credits-economie.md).
+Les contrats font désormais partie du [passe de saison](../le-serveur/passe-de-saison.md) : ce sont des quêtes SkyPvP qui rapportent de l'**XP de passe**, et non plus des pièces. Chaque joueur reçoit ses propres quêtes, tirées parmi celles de tout le réseau : une quête SkyPvP n'est donc pas garantie chaque jour.
 
-| Rythme                | Objectifs                                 |
+| Rythme                | Objectifs possibles                       |
 | --------------------- | ----------------------------------------- |
-| **Quotidiens** (3)    | Éliminations, assistances, coffres pillés |
-| **Hebdomadaires** (2) | Éliminations, primes                      |
+| **Du jour**           | Éliminations, assistances, coffres pillés |
+| **De la semaine**     | Éliminations, primes                      |
 
-`/skypvp contracts` pour les consulter.
+`/skypvp contracts` ouvre le passe.
 
 ## 🎉 Événements automatiques
 
@@ -219,7 +221,7 @@ Trois événements tournent d'eux-mêmes :
 
 Une saison dure **30 jours** (heure de Paris). Chaque saison a son propre classement, et vos statistiques all-time ne sont jamais remises à zéro.
 
-Les récompenses de rang se réclament avec `/skypvp season claim`. Elles ne sont jamais versées deux fois, même après un redémarrage.
+Les 10 premiers reçoivent des pièces : 10 000 pour le premier, 5 000 pour le deuxième, 2 500 pour le troisième et 500 de la 4ᵉ à la 10ᵉ place. Ces récompenses de rang se réclament avec `/skypvp season claim`. Elles ne sont jamais versées deux fois, même après un redémarrage.
 
 ## 🏆 Classements
 
@@ -237,7 +239,7 @@ Deux tableaux muraux complètent le podium : **Top Morts** et **Top Temps de jeu
 | `/skypvp spawn`                 | Retour à la safezone (5 s de canalisation)     |
 | `/skypvp stats [joueur]`        | Statistiques                                   |
 | `/skypvp top [métrique] [page]` | Classements                                    |
-| `/skypvp contracts`             | Contrats quotidiens et hebdomadaires           |
+| `/skypvp contracts`             | Ouvre le passe de saison et ses quêtes         |
 | `/skypvp season [claim]`        | Saison en cours et réclamation des récompenses |
 
 ## 💡 Bon à savoir
