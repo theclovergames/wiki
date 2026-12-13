@@ -10,10 +10,10 @@ description: Adresse du serveur, versions compatibles et première connexion.
 | -------- | --------------------- | --------------------- |
 | Adresse  | `play.clovergames.fr` | `play.clovergames.fr` |
 | Port     | Aucun à saisir        | `19132`               |
-| Version  | **26.3** uniquement   | La plus récente       |
+| Version  | **26.4**              | La plus récente       |
 
 {% hint style="info" %}
-**Le réseau tourne en Minecraft 26.3.** C'est la seule version Java acceptée : les profils plus anciens, `1.21` comprise, ne peuvent plus se connecter. Sélectionnez `26.3` dans votre lanceur avant de rejoindre.
+**Le réseau tourne en Minecraft Java 26.4.** Dans le Clover Launcher, sélectionnez **Clover Games**. Le launcher installe automatiquement la version du jeu et le mod Clover Client. Avec un autre lanceur, sélectionnez la version `26.4`.
 {% endhint %}
 
 {% hint style="success" %}
@@ -24,7 +24,7 @@ description: Adresse du serveur, versions compatibles et première connexion.
 
 {% tabs %}
 {% tab title="Java" %}
-1. Lancez Minecraft Java en version **26.3**.
+1. Lancez Minecraft Java en version **26.4**.
 2. Ouvrez **Multijoueur**, puis **Ajouter un serveur**.
 3. Nom du serveur : `Clover Games`.
 4. Adresse du serveur : `play.clovergames.fr`.
@@ -91,7 +91,7 @@ La liste complète est sur [Toutes les commandes](../reference/commandes.md).
 
 ## 🛠️ En cas de problème de connexion
 
-1. Java : vérifiez que votre version est bien **26.3**. Bedrock : mettez le jeu à jour.
+1. Java : vérifiez que votre version est bien **26.4**. Bedrock : mettez le jeu à jour.
 2. Vérifiez l'adresse : `play.clovergames.fr`, sans espace. Aucun port en Java, `19132` en Bedrock.
 3. Consultez le canal d'annonces du [Discord](https://discord.gg/theclovergames) : une maintenance est peut-être en cours.
 4. Si le problème persiste, ouvrez un ticket : [Support et signalements](../le-serveur/support-et-signalements.md).
