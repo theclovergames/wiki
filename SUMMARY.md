@@ -21,7 +21,7 @@
 * [Succès](le-serveur/succes.md)
 * [Votes et récompenses](le-serveur/votes-et-recompenses.md)
 * [Rangs et grades](le-serveur/rangs-et-grades.md)
-* [Coinflip](le-serveur/coinflip.md)
+* [Fermeture du Coinflip](le-serveur/coinflip.md)
 
 ## Compte et communauté
 

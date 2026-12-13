@@ -47,18 +47,50 @@ Chaque palier porte **deux récompenses** : une sur la piste gratuite, une sur l
 
 | Piste        | Prix                          | Contenu de la saison 1                                                                                  |
 | ------------ | ----------------------------- | ------------------------------------------------------------------------------------------------------- |
-| **Gratuite** | Ouverte à tous                | **30 000 pièces** (de 400 à 800 par palier, 6 000 au palier 50), 8 clés de vote, 4 boosters d'XP         |
-| **Premium**  | 499 crédits ou 49 900 pièces  | **11 cosmétiques**, dont la **Couronne d'or** au palier 50, 20 clés de caisse (10 communes, 5 peu communes, 4 rares, 1 légendaire), 20 boosters d'XP |
+| **Gratuite** | Ouverte à tous | 30 000 pièces et 12 clés de vote |
+| **Premium** | 499 crédits ou 49 900 pièces | 50 cosmétiques fixes, dont la Couronne d’or au palier 50 |
 
 {% hint style="success" %}
 **Le premium est rétroactif.** Si vous l'achetez en cours de saison, les récompenses premium des paliers déjà atteints deviennent réclamables aussitôt : rien n'est perdu à attendre.
 {% endhint %}
 
 {% hint style="info" %}
-**La piste premium ne verse aucune pièce.** Les pièces se gagnent en jouant, et la piste gratuite en donne déjà 30 000. Le premium apporte des cosmétiques, des clés et des boosters.
+La piste premium ne donne ni clé, ni monnaie, ni booster. L’achat ne rapporte aucune XP. La quête « Une heure ensemble » demande une heure de jeu actif dans la semaine.
 {% endhint %}
 
 Le premium s'achète dans `/shop`, rayon **Grades**, ou depuis la carte **Piste premium** du passe. Il vaut pour une saison. Voir [Crédits et pièces](credits-economie.md).
+
+### Les 50 cosmétiques de la saison 1
+
+Consultez votre collection avant de payer. Un cosmétique déjà obtenu ne se cumule pas. Les paliers déjà réclamés gardent leur statut.
+
+| Palier | Objet | Palier | Objet |
+| ---: | --- | ---: | --- |
+| 1 | Chapeau de paille | 26 | Costume Éclair |
+| 2 | Casquette à hélice | 27 | Robe de mage |
+| 3 | Couronne de fleurs | 28 | Combinaison d'astronaute |
+| 4 | Casque audio | 29 | Haut-de-forme |
+| 5 | Casque viking | 30 | Armure infernale |
+| 6 | Chapeau de sorcier | 31 | Petit nuage |
+| 7 | Casque militaire | 32 | Flocons tourbillonnants |
+| 8 | Casserole | 33 | Orbites arcanes |
+| 9 | Notes de musique | 34 | Feu d'artifice |
+| 10 | Tête de poulet | 35 | Aurore boréale |
+| 11 | Bonnet d'aviateur | 36 | Empreintes |
+| 12 | Casque de moto | 37 | Sentier fleuri |
+| 13 | Casque de plongée | 38 | Pétales de cerisier |
+| 14 | Sac d'aventurier | 39 | Cercle runique |
+| 15 | Carquois | 40 | Éclair au sol |
+| 16 | Épées croisées | 41 | Ruban arc-en-ciel |
+| 17 | Bouclier du gardien | 42 | Pistolet à peinture |
+| 18 | Guitare électrique | 43 | Lanterne céleste |
+| 19 | Double hélice | 44 | Jetpack |
+| 20 | Ailes de dragon | 45 | Totem festif |
+| 21 | Ailes séraphiques | 46 | Juke-box |
+| 22 | Costume de grenouille | 47 | Boule disco |
+| 23 | Tenue de pirate | 48 | Pluie de météores |
+| 24 | Fanfare | 49 | Armure de chevalier |
+| 25 | Tenue de ninja | 50 | Couronne d'or |
 
 ### Réclamer un palier
 

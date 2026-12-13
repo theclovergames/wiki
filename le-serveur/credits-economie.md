@@ -6,25 +6,15 @@ description: >-
 
 # Crédits et pièces
 
-Clover Games utilise **deux monnaies**, qui ne se mélangent jamais :
+Les **crédits** servent dans la boutique. Les **pièces** récompensent votre activité. Consultez les deux soldes avec `/balance`.
 
-* les **crédits**, la monnaie de la boutique, qui s'achètent en euros ;
-* les **pièces**, la monnaie du jeu, qui se gagnent uniquement en jouant.
+| | Crédits | Pièces |
+| --- | --- | --- |
+| Obtention | Packs de la [boutique](https://clovergames.fr/shop) et offre de bienvenue du Clover Launcher pour les comptes éligibles | Jeu, votes, défis et récompenses |
+| Utilisation | Grades, cosmétiques, passe premium | Articles éligibles de la boutique, comptoirs et fidélité |
+| Transfert entre joueurs | Aucun | `/pay` dans la limite de 50 000 pièces par jour, et comptoirs |
 
-|                         | Crédits                                                       | Pièces                                                                     |
-| ----------------------- | ------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Comment les obtenir     | Uniquement avec les packs de la [boutique](https://clovergames.fr/shop) | Uniquement en jouant                                                       |
-| Valeur                  | **100 crédits = 1,00 €**                                       | Repère : **10 000 pièces = 1 € de boutique**                               |
-| Ce qu'elles achètent    | Grades, cosmétiques, boosters d'XP, clés de caisse, passe de saison premium | Les mêmes articles, à prix ×100, et tout le contenu de jeu : comptoirs, Coinflip, boutique fidélité |
-| Transfert entre joueurs | Jamais                                                        | `/pay`, 50 000 par jour au plus, et étals des comptoirs                    |
-| Mise au Coinflip        | Jamais                                                        | Oui                                                                        |
-| Solde de départ         | 0                                                             | 0                                                                          |
-
-Vos deux soldes sont **communs à tout le réseau** : ce que vous gagnez dans un mode est utilisable dans tous les autres, et consultable sur le [site](https://clovergames.fr) comme en jeu.
-
-{% hint style="info" %}
-**Aucune conversion.** Aucune commande ni aucun article ne transforme des crédits en pièces, ou des pièces en crédits. Les crédits ne se gagnent jamais en jeu : ni vote, ni niveau, ni saison, ni parrainage, ni grade. Seules les [clés de caisse](#les-cles-de-caisse) peuvent faire tomber des pièces, avec un gain plafonné.
-{% endhint %}
+Ces soldes sont utilisables sur le réseau Clover Games. Les deux monnaies ne s’échangent pas entre elles et ne peuvent pas être converties en argent réel. Pour une question sur un achat, contactez [l’éditeur](mailto:contact@kaysuto.fr).
 
 {% hint style="warning" %}
 **Ce qui a changé avec les deux monnaies**, à partir du déploiement de la mise à jour :
@@ -73,7 +63,7 @@ Les plafonds se comptent par joueur et par jour, de minuit à minuit (heure de P
 Le temps **AFK ne compte pas**, sauf dans la **zone AFK du Lobby**, qui rapporte 60 pièces par heure pendant 6 heures par jour au plus. Ailleurs, rester connecté sans jouer ne rapporte rien.
 {% endhint %}
 
-Le [Coinflip](coinflip.md) ne crée pas de pièces : il en déplace d'un joueur à l'autre, et en détruit 5 % à chaque duel.
+Le [Coinflip](coinflip.md) est fermé.
 
 ## 🛒 Dépenser crédits et pièces
 
@@ -81,16 +71,13 @@ Le [Coinflip](coinflip.md) ne crée pas de pièces : il en déplace d'un joueur 
 | ----------------------------------------- | :--------: | ---------------------------------- |
 | Grades                                    | ✅         | ✅, prix ×100                      |
 | Cosmétiques, familiers et gadgets         | ✅         | ✅, prix ×100, sauf exclusivités    |
-| Boosters d'XP                             | ✅         | ✅, prix ×100                      |
-| Clés de caisse                            | ✅         | ✅, prix ×100                      |
 | Passe de saison premium                   | ✅         | ✅, prix ×100                      |
 | [Boutique fidélité](#la-boutique-fidelite) | ✘          | ✅                                 |
-| [Coinflip](coinflip.md)                   | ✘          | ✅                                 |
 | Étals des comptoirs, en Survie            | ✘          | ✅, de 100 à 50 000 par offre      |
 | Donjons et changement de métier, en Survie | ✘         | ✅, si le mode les propose         |
 
 {% hint style="info" %}
-**Payer en pièces est toujours possible, et toujours plus cher.** 1 € de boutique vaut 10 000 pièces, soit une dizaine d'heures de jeu actif. Quelques exclusivités, comme les cosmétiques premium du passe de saison, ne se paient qu'en crédits. Sur la [boutique du site](https://clovergames.fr/shop), un article se paie aussi directement par carte.
+Consultez les moyens de paiement indiqués sur chaque fiche. Les packs de crédits s’achètent uniquement en euros. Les tarifs en pièces et en crédits sont des prix d’achat.
 {% endhint %}
 
 {% hint style="warning" %}
@@ -101,15 +88,15 @@ Le [Coinflip](coinflip.md) ne crée pas de pièces : il en déplace d'un joueur 
 
 `/shop` ouvre la **caisse unique du réseau**. Ce qui se vendait auparavant dans le menu d'un mode se vend désormais ici, depuis n'importe quel serveur.
 
-Le hub sépare quatre rayons, payables en crédits ou en pièces (grades, boosters, clés, cosmétiques), et quatre compléments, dont les packs de crédits et le site.
+Le menu regroupe les grades, le passe de saison, les cosmétiques et les familiers. Vous pouvez aussi consulter vos caisses et votre ancien stock de boosters.
 
 {% hint style="info" %}
 Deux rayons de cosmétiques, et la distinction compte : **Cosmétiques de mode** regroupe ce qui se déclenche pendant une partie (victoire, élimination, lit, marchand BedWars), **Cosmétiques du réseau** la collection que vous portez partout.
 {% endhint %}
 
-Chaque article annonce son prix en crédits, **sa valeur en euros** et son prix en pièces, puis son état : achetable, déjà possédé, ou **le montant qu'il vous manque**. Le dialogue de confirmation propose **un bouton par monnaie**, par exemple « Payer 499 crédits » et « Payer 49 900 pièces ». Un bouton est grisé si votre solde ne suffit pas, ou si l'article ne se paie qu'en crédits.
+Vérifiez le prix et la monnaie avant de confirmer. Pour le VIP, vous pouvez choisir entre 499 crédits et 49 900 pièces en jeu.
 
-| Grade        | Crédits | Valeur  | Pièces  |
+| Grade        | Crédits | Prix web | Pièces  |
 | ------------ | ------: | ------: | ------: |
 | **VIP**      |     499 | 4,99 €  |  49 900 |
 | **Prestige** |   1 299 | 12,99 € | 129 900 |
@@ -126,29 +113,9 @@ Côté BedWars, `/bw cosmetics` devient une **armoire** : il équipe ce que vous
 
 ### Les clés de caisse
 
-Le rayon **Clés de caisses** vend quatre clés. Vous choisissez la quantité, de 1 à 64, au moment de confirmer l'achat.
+Les clés se gagnent en jouant, par exemple avec les paliers de niveau, les votes, la pêche et la piste gratuite du passe. Les anciennes clés restent utilisables. Aucune clé n’est vendue dans la boutique ou la boutique fidélité.
 
-| Clé            | Prix                               | Cosmétiques surtout tirés       | Bonus possibles                                     |
-| -------------- | ---------------------------------- | ------------------------------- | --------------------------------------------------- |
-| **Commune**    | 350 crédits ou 35 000 pièces       | Communs                         | 1 000 à 4 000 pièces                                |
-| **Peu commune** | 700 crédits ou 70 000 pièces      | Communs et peu communs          | 3 000 à 9 000 pièces, clé commune                   |
-| **Rare**       | 1 500 crédits ou 150 000 pièces    | Rares                           | 8 000 à 22 000 pièces, clé peu commune              |
-| **Légendaire** | 3 000 crédits ou 300 000 pièces    | Rares et légendaires            | 25 000 à 60 000 pièces, clé rare                    |
-| **De vote**    | Ne s'achète pas : se gagne en votant et dans le passe de saison | Toutes raretés, surtout communs | 5 000 à 25 000 pièces, 250 à 1 000 XP réseau, clé de vote |
-
-Chaque clé ouvre sa propre caisse, et le tirage rapporte soit un cosmétique, soit l'un des bonus ci-dessus. Les familiers comptent parmi les cosmétiques : chaque caisse peut vous donner un familier qui vous manque.
-
-{% hint style="info" %}
-**Une clé n'est pas un moyen d'acheter des pièces.** Le meilleur bonus en pièces d'une caisse vaut au plus 20 % du prix de sa clé en pièces.
-{% endhint %}
-
-{% hint style="success" %}
-**Jamais de doublon.** Un cosmétique que vous possédez déjà ne peut plus sortir d'une caisse.
-{% endhint %}
-
-`/gadget crates` ouvre vos caisses et affiche les **chances exactes** de chacune. Une caisse posée dans le monde s'ouvre aussi d'un **clic droit**, si vous avez une clé de cette caisse ; un **clic gauche** ouvre le menu des caisses et leurs chances.
-
-Les clés se gagnent aussi en jeu : en montant de niveau, en réclamant vos [paliers de vote](votes-et-recompenses.md), vos paliers de temps de jeu et ceux du [passe de saison](passe-de-saison.md), et à la [pêche](../jouer/creatif.md).
+Ouvrez `/gadget crates` pour voir votre stock et les chances de chaque lot. Les caisses proposent des cosmétiques ou des familiers qui manquent à votre collection. Elles ne distribuent plus de pièces, d’XP ni d’autres clés.
 
 ### La boutique fidélité
 
@@ -156,8 +123,6 @@ L'entrée **Boutique fidélité** du hub (ou `/tempsdejeu boutique`) propose des
 
 | Offre                        | Temps de jeu | Votes |          Prix | Achats max. |
 | ---------------------------- | -----------: | ----: | ------------: | ----------: |
-| 1 clé de fidélité            |         10 h |     5 |  50 000 pièces |           5 |
-| 3 clés de fidélité           |         50 h |    20 | 140 000 pièces |           3 |
 | Jouet Canon à confettis      |        100 h |    30 | 150 000 pièces |           1 |
 | Sillage Poussière d'émeraude |        250 h |    60 | 150 000 pièces |           1 |
 | Signature Danse du trèfle    |        500 h |   100 | 250 000 pièces |           1 |
@@ -169,7 +134,7 @@ Les offres encore verrouillées restent visibles, avec votre progression sur cha
 
 ## 💶 Acheter des crédits
 
-Les **packs de crédits** sont disponibles sur la [boutique](https://clovergames.fr/shop). C'est la seule façon d'obtenir des crédits, et c'est ce qui finance l'hébergement et le développement du réseau.
+Les [packs de crédits](https://clovergames.fr/shop) financent le développement du réseau. Le cadeau de bienvenue du Clover Launcher peut aussi offrir 100 crédits, une fois par compte éligible.
 
 | Pack          |    Prix |
 | ------------- | ------: |
@@ -185,7 +150,7 @@ Les packs les plus gros contiennent un bonus : de 100 crédits par euro pour le 
 {% endhint %}
 
 {% hint style="success" %}
-**Acheter ne rend jamais plus fort.** Les crédits donnent accès à des apparences, des familiers et du confort, à rien qui se joue. Un joueur qui n'achète jamais rien reste à égalité stricte dans tous les modes compétitifs, et il peut obtenir les mêmes articles en pièces, en jouant.
+Les crédits ne débloquent aucun kit PvPSoup ou SkyPvP. La progression et les classements se gagnent en jouant.
 {% endhint %}
 
 {% hint style="info" %}
@@ -194,23 +159,7 @@ Les packs les plus gros contiennent un bonus : de 100 crédits par euro pour le 
 
 ### Boosters d'XP
 
-Un **booster** multiplie l'XP que vous gagnez, sur **tous les modes du réseau**, pendant une durée limitée.
-
-| Booster      | Durée  | Prix                         |
-| ------------ | ------ | ---------------------------- |
-| **×1,5**     | 1 h    | 35 crédits ou 3 500 pièces   |
-| **×2**       | 30 min | 40 crédits ou 4 000 pièces   |
-| **×2**       | 1 h    | 70 crédits ou 7 000 pièces   |
-
-Ils se vendent aussi par lots de 3 et de 5, dans `/shop`, rayon **Boosters d'XP**, ou sur la [boutique](https://clovergames.fr/shop).
-
-Un booster acheté **rejoint votre stock** sans démarrer : c'est vous qui choisissez le moment. Pour l'ouvrir, `/leveling booster`, l'entrée **Boosters d'XP** du menu boutique, ou l'objet du même nom dans la barre BedWars. Un clic sur un booster le lance.
-
-{% hint style="info" %}
-**Un seul booster tourne à la fois**, les autres attendent leur tour dans votre stock. La durée s'écoule en **temps réel** : elle continue si vous changez de serveur, et même si vous vous déconnectez. Vous êtes prévenu à l'expiration.
-{% endhint %}
-
-Le multiplicateur s'applique à votre **niveau réseau** comme aux **progressions propres à chaque mode**, dont celle qui débloque les kits PvPSoup. Les kits SkyPvP, eux, se débloquent aux éliminations : un booster ne les rapproche pas. Un booster vous fait donc avancer plus vite, mais ne débloque rien d'inaccessible et ne rend aucun kit plus fort qu'un autre : la règle ci-dessus tient.
+La vente et l’activation des boosters personnels sont suspendues. L’XP de chaque mode et celle du réseau sont calculées sans multiplicateur personnel. Vous pouvez consulter votre stock avec `/leveling booster`. Pour un achat passé, écrivez à [l’assistance](mailto:contact@kaysuto.fr) avec votre référence.
 
 ## 🔎 Consulter et transférer
 
@@ -227,7 +176,7 @@ Un transfert avec `/pay` est **immédiat et définitif**. Vérifiez le pseudo et
 {% endhint %}
 
 {% hint style="warning" %}
-**Vendre ou acheter des pièces, des crédits ou des comptes contre de l'argent réel est interdit**, et sanctionné comme tel. Les crédits ne s'obtiennent que sur la [boutique officielle](https://clovergames.fr/shop), et les pièces ne s'achètent pas : un joueur qui vous en propose de la main à la main enfreint le règlement, et vous exposez votre compte en acceptant.
+Les échanges de pièces, de crédits ou de comptes contre de l’argent réel entre joueurs sont interdits. Achetez vos packs uniquement sur [la boutique de Clover Games](https://clovergames.fr/shop).
 {% endhint %}
 
 ## 🧾 Traçabilité

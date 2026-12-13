@@ -8,7 +8,7 @@ description: Les grades joueur, communautaires et staff de Clover Games, et ce q
 
 Les grades joueur s'obtiennent sur la [boutique](https://clovergames.fr/shop) ou en jeu avec `/shop`, rayon **Grades**. Sur le site, ils se paient par carte, en **crédits** ou en **pièces** ; en jeu, en crédits ou en pièces. Ils sont **permanents** et cumulatifs : chaque grade conserve les avantages du précédent.
 
-| Grade | Crédits | Valeur | Pièces |
+| Grade | Crédits | Prix sur le site | Pièces |
 | --- | ---: | ---: | ---: |
 | **VIP** | 499 | 4,99 € | 49 900 |
 | **Prestige** | 1 299 | 12,99 € | 129 900 |
@@ -23,31 +23,27 @@ Les grades joueur s'obtiennent sur la [boutique](https://clovergames.fr/shop) ou
 **Un grade ne rapporte aucune monnaie.** Ni crédits ni pièces, ni chaque mois ni ponctuellement.
 {% endhint %}
 
-{% hint style="success" %}
-**Aucun grade ne procure d'avantage en combat.** Les grades touchent l'identité visuelle et le confort de jeu. Un joueur sans grade n'est jamais désavantagé dans un mode compétitif.
-{% endhint %}
+### Les cosmétiques de chaque grade
 
-### Ce que chaque grade ajoute
+**Joueur** est le grade gratuit. Les modes de jeu, les conditions de déblocage des kits et le poids des votes BedWars restent les mêmes pour tous.
 
-| | Joueur | VIP | Prestige | Légende | Divin |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| Identité et couleur dédiées | ✘ | ✅ | ✅ | ✅ | ✅ |
-| Glyphe exclusif | ✘ | ✅ | ✅ | ✅ | ✅ |
-| Nombre de *homes* | 1 | 3 | 3 | 5 | 5 |
-| `/feed` | ✘ | ✅ | ✅ | ✅ | ✅ |
-| `/nick` aléatoire | ✘ | ✘ | ✅ | ✅ | ✅ |
-| `/fly` dans les zones autorisées | ✘ | ✘ | ✘ | ✅ | ✅ |
+Chaque grade de la boutique donne une couleur et un glyphe distinctifs. Ouvrez `/cosmetiques` pour équiper les objets inclus. Si vous possédez déjà un objet, il ne se cumule pas.
 
-{% hint style="success" %}
-Ce que donne un grade est **visible ou pratique** : une identité, un glyphe, des raccourcis de confort. Jamais de la richesse ni de la puissance.
-{% endhint %}
+| Grade | Cosmétiques inclus |
+| --- | --- |
+| VIP | Chapeau de fête |
+| Prestige | Chapeau de fête et aura Lucioles |
+| Légende | Tous les précédents et traînée Comète |
+| Divin | Tous les précédents et animation Tornade |
+
+Les grades achetés sont permanents. Un VIP temporaire offert avec le launcher donne accès au Chapeau de fête pendant sa durée. Les objets acquis séparément restent dans votre collection.
 
 ### Avant d'acheter
 
 - Le catalogue complet et à jour de chaque offre se trouve sur [clovergames.fr/shop](https://clovergames.fr/shop).
 - Un grade est lié à votre compte Minecraft. Vérifiez votre pseudo avant de valider.
-- `/fly` n'est pas disponible dans les modes compétitifs : il serait un avantage.
-- En cas de problème de livraison, ouvrez un ticket. Voir [Support et signalements](support-et-signalements.md#probleme-dachat-ou-de-pieces).
+- Les grades ne donnent ni vol, ni restauration de la faim, ni pseudo d’emprunt. La limite de homes est commune à tous les joueurs.
+- Pour un achat, contactez [le vendeur](mailto:contact@kaysuto.fr) avec la référence de commande. Voir [Support et signalements](support-et-signalements.md#probleme-dachat-ou-de-pieces).
 
 ## 🤝 Grades communautaires
 

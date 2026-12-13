@@ -43,5 +43,9 @@ Les annonces et le support passent par le Discord. Si le lien court ne fonctionn
 * Des cosmétiques et familiers sans avantage en combat.
 
 {% hint style="success" %}
-Aucun avantage compétitif n'est vendu. Les grades et cosmétiques touchent l'apparence et le confort, jamais la puissance en jeu.
+Les [grades](le-serveur/rangs-et-grades.md) personnalisent votre identité et votre collection. Les kits se débloquent en jouant.
+
+Clover Games est responsable du serveur et de sa [boutique](https://clovergames.fr/shop). [Contacter le vendeur](mailto:contact@kaysuto.fr).
+
+Pas un service Minecraft officiel. Non approuvé ou associé à Mojang ou Microsoft.
 {% endhint %}

@@ -57,7 +57,7 @@ Elles ne vous sont de toute façon jamais envoyées pendant un match ni lorsque 
 | `/warp <nom>` | Rejoint une destination du serveur |
 | `/warps` | Liste les destinations disponibles |
 
-Le nombre de homes dépend de votre grade : **1** par défaut, **3** avec VIP, **5** avec Légende. Voir [Rangs et grades](../le-serveur/rangs-et-grades.md).
+Le plafond des homes est commun à tous les grades. Utilisez `/homes` pour connaître la limite de votre serveur.
 
 ## 🌀 Téléportation entre joueurs
 
@@ -106,28 +106,14 @@ Les deux monnaies sont expliquées sur [Crédits et pièces](../le-serveur/credi
 
 ## 🪙 Coinflip
 
-Le Coinflip se mise en **pièces**, celles que vous gagnez en jouant, jamais en crédits.
-
-| Commande | Effet |
-| --- | --- |
-| `/coinflip` | Menu des annonces |
-| `/coinflip create <mise> <face\|pile>` | Publie une annonce |
-| `/coinflip accept <id>` | Accepte une annonce |
-| `/coinflip cancel` | Annule votre annonce |
-| `/coinflip list` | Annonces ouvertes |
-| `/coinflip stats` | Portefeuille et statistiques |
-| `/coinflip verifier <id>` | Vérifie le tirage d'un duel passé |
-
-La mise va de **100 à 1 000 pièces**, avec une perte maximale de 2 000 pièces par jour. 5 % du pot sont détruits à chaque duel : le Coinflip ne crée jamais de pièces.
-
-Tous les détails sont sur [Coinflip](../le-serveur/coinflip.md).
+`/coinflip` informe de la [fermeture des mises](../le-serveur/coinflip.md).
 
 ## 📈 Progression
 
 | Commande | Alias | Effet |
 | --- | --- | --- |
 | `/leveling` | | Vos niveaux, votre XP et vos récompenses |
-| `/leveling booster` | | Votre stock de boosters d'XP, et leur activation |
+| `/leveling booster` | | Ancien stock de boosters, en consultation seule |
 | `/passe` | `/defis`, `/challenges`, `/bp` | [Passe de saison](../le-serveur/passe-de-saison.md) : quêtes du jour et de la semaine, paliers à réclamer |
 | `/succes` | `/achievements`, `/exploits` | Vos [succès](../le-serveur/succes.md) par mode |
 | `/playtime` | `/tempsdejeu` | Votre temps de jeu et vos paliers |
@@ -282,17 +268,6 @@ Tous les détails sont sur [Practice](../jouer/practice.md).
 | `/near` | Liste les joueurs proches |
 | `/ping` | Affiche votre latence |
 
-## 👑 Commandes liées à un grade
+## Grades et personnalisation
 
-| Commande | Grade requis | Effet |
-| --- | --- | --- |
-| `/feed` | VIP | Restaure votre faim |
-| `/nick` | Prestige | Pseudo aléatoire |
-| `/unnick` | Prestige | Retire votre pseudo d'emprunt |
-| `/fly` | Légende | Vol dans les zones autorisées |
-
-Détail des grades sur [Rangs et grades](../le-serveur/rangs-et-grades.md).
-
-{% hint style="info" %}
-`/fly` n'est pas disponible dans les modes compétitifs : ce serait un avantage de jeu.
-{% endhint %}
+Ouvrez `/cosmetiques` pour retrouver les objets de votre [grade](../le-serveur/rangs-et-grades.md). Les grades de la boutique ne donnent plus `/feed`, `/nick` ni `/fly`. Si vous portez encore un ancien alias, utilisez `/nick off` pour le retirer.
