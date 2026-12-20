@@ -117,7 +117,6 @@ Les deux monnaies sont expliquées sur [Crédits et pièces](../le-serveur/credi
 | `/passe` | `/defis`, `/challenges`, `/bp` | [Passe de saison](../le-serveur/passe-de-saison.md) : quêtes du jour et de la semaine, paliers à réclamer |
 | `/succes` | `/achievements`, `/exploits` | Vos [succès](../le-serveur/succes.md) par mode |
 | `/playtime` | `/tempsdejeu` | Votre temps de jeu et vos paliers |
-| `/tempsdejeu boutique` | `/playtime shop` | Boutique fidélité : offres débloquées par le temps de jeu et les votes |
 | `/vote` | | Sites de vote, paliers et classement |
 | `/vote rewards` | | Réclame vos paliers de vote |
 | `/vote top [alltime]` | | Classement mensuel ou général |

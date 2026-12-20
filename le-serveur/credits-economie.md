@@ -11,7 +11,7 @@ Les **crédits** servent dans la boutique. Les **pièces** récompensent votre a
 | | Crédits | Pièces |
 | --- | --- | --- |
 | Obtention | Packs de la [boutique](https://clovergames.fr/shop) et offre de bienvenue du Clover Launcher pour les comptes éligibles | Jeu, votes, défis et récompenses |
-| Utilisation | Grades, cosmétiques, passe premium | Articles éligibles de la boutique, comptoirs et fidélité |
+| Utilisation | Grades, cosmétiques, passe premium | Articles éligibles de la boutique et comptoirs |
 | Transfert entre joueurs | Aucun | `/pay` dans la limite de 50 000 pièces par jour, et comptoirs |
 
 Ces soldes sont utilisables sur le réseau Clover Games. Les deux monnaies ne s’échangent pas entre elles et ne peuvent pas être converties en argent réel. Pour une question sur un achat, contactez [l’éditeur](mailto:contact@kaysuto.fr).
@@ -72,7 +72,6 @@ Le [Coinflip](coinflip.md) est fermé.
 | Grades                                    | ✅         | ✅, prix ×100                      |
 | Cosmétiques, familiers et gadgets         | ✅         | ✅, prix ×100, sauf exclusivités    |
 | Passe de saison premium                   | ✅         | ✅, prix ×100                      |
-| [Boutique fidélité](#la-boutique-fidelite) | ✘          | ✅                                 |
 | Étals des comptoirs, en Survie            | ✘          | ✅, de 100 à 50 000 par offre      |
 | Donjons et changement de métier, en Survie | ✘         | ✅, si le mode les propose         |
 
@@ -113,24 +112,9 @@ Côté BedWars, `/bw cosmetics` devient une **armoire** : il équipe ce que vous
 
 ### Les clés de caisse
 
-Les clés se gagnent en jouant, par exemple avec les paliers de niveau, les votes, la pêche et la piste gratuite du passe. Les anciennes clés restent utilisables. Aucune clé n’est vendue dans la boutique ou la boutique fidélité.
+Les clés se gagnent en jouant, par exemple avec les paliers de niveau, les votes, la pêche et la piste gratuite du passe. Les anciennes clés restent utilisables. Aucune clé n’est vendue dans la boutique.
 
 Ouvrez `/gadget crates` pour voir votre stock et les chances de chaque lot. Les caisses proposent des cosmétiques ou des familiers qui manquent à votre collection. Elles ne distribuent plus de pièces, d’XP ni d’autres clés.
-
-### La boutique fidélité
-
-L'entrée **Boutique fidélité** du hub (ou `/tempsdejeu boutique`) propose des offres payées en pièces, mais réservées aux joueurs réguliers. Chacune demande **à la fois** un temps de jeu réseau et un nombre de votes cumulés, et son nombre d'achats est limité.
-
-| Offre                        | Temps de jeu | Votes |          Prix | Achats max. |
-| ---------------------------- | -----------: | ----: | ------------: | ----------: |
-| Jouet Canon à confettis      |        100 h |    30 | 150 000 pièces |           1 |
-| Sillage Poussière d'émeraude |        250 h |    60 | 150 000 pièces |           1 |
-| Signature Danse du trèfle    |        500 h |   100 | 250 000 pièces |           1 |
-| Aura Halo Clover             |        750 h |   150 | 250 000 pièces |           1 |
-
-{% hint style="info" %}
-Les offres encore verrouillées restent visibles, avec votre progression sur chaque condition. Les deux seuils sont revérifiés au moment de payer.
-{% endhint %}
 
 ## 💶 Acheter des crédits
 
