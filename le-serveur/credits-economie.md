@@ -74,6 +74,7 @@ Le [Coinflip](coinflip.md) est fermé.
 | Passe de saison premium                   | ✅         | ✅, prix ×100                      |
 | [Boutique fidélité](#la-boutique-fidelite) | ✘          | ✅                                 |
 | Étals des comptoirs, en Survie            | ✘          | ✅, de 100 à 50 000 par offre      |
+| [Boosters d'XP](#boosters-dxp)             | ✘          | ✅, de 2 000 à 4 000               |
 | Donjons et changement de métier, en Survie | ✘         | ✅, si le mode les propose         |
 
 {% hint style="info" %}
@@ -88,7 +89,7 @@ Consultez les moyens de paiement indiqués sur chaque fiche. Les packs de crédi
 
 `/shop` ouvre la **caisse unique du réseau**. Ce qui se vendait auparavant dans le menu d'un mode se vend désormais ici, depuis n'importe quel serveur.
 
-Le menu regroupe les grades, le passe de saison, les cosmétiques et les familiers. Vous pouvez aussi consulter vos caisses et votre ancien stock de boosters.
+Le menu regroupe les grades, le passe de saison, les cosmétiques, les familiers et les boosters d'XP. Vous pouvez aussi consulter vos caisses.
 
 {% hint style="info" %}
 Deux rayons de cosmétiques, et la distinction compte : **Cosmétiques de mode** regroupe ce qui se déclenche pendant une partie (victoire, élimination, lit, marchand BedWars), **Cosmétiques du réseau** la collection que vous portez partout.
@@ -159,7 +160,17 @@ Les crédits ne débloquent aucun kit PvPSoup ou SkyPvP. La progression et les c
 
 ### Boosters d'XP
 
-La vente et l’activation des boosters personnels sont suspendues. L’XP de chaque mode et celle du réseau sont calculées sans multiplicateur personnel. Vous pouvez consulter votre stock avec `/leveling booster`. Pour un achat passé, écrivez à [l’assistance](mailto:contact@kaysuto.fr) avec votre référence.
+Un booster multiplie l'XP que vous gagnez, dans tous les modes, pendant une durée limitée. Il se paie **en pièces uniquement**, jamais en crédits.
+
+| Booster | Durée | Prix |
+| ------- | ----: | ---: |
+| **×1,5** | 1 h | 2 000 pièces |
+| **×2** | 30 min | 2 500 pièces |
+| **×2** | 1 h | 4 000 pièces |
+
+Vous pouvez en acheter jusqu'à cinq à la fois. Ils rejoignent votre stock, que vous ouvrez avec `/leveling booster` pour en lancer un quand vous le souhaitez. Un seul booster tourne à la fois et sa durée continue de s'écouler si vous changez de serveur ou vous déconnectez.
+
+Les boosters de l'ancienne vente restent visibles dans votre stock, mais ne peuvent plus être activés. Pour un achat passé, écrivez à [l’assistance](mailto:contact@kaysuto.fr) avec votre référence.
 
 ## 🔎 Consulter et transférer
 

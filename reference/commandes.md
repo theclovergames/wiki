@@ -113,7 +113,7 @@ Les deux monnaies sont expliquées sur [Crédits et pièces](../le-serveur/credi
 | Commande | Alias | Effet |
 | --- | --- | --- |
 | `/leveling` | | Vos niveaux, votre XP et vos récompenses |
-| `/leveling booster` | | Ancien stock de boosters, en consultation seule |
+| `/leveling booster` | | Votre stock de [boosters d'XP](../le-serveur/credits-economie.md#boosters-dxp), à activer quand vous voulez |
 | `/passe` | `/defis`, `/challenges`, `/bp` | [Passe de saison](../le-serveur/passe-de-saison.md) : quêtes du jour et de la semaine, paliers à réclamer |
 | `/succes` | `/achievements`, `/exploits` | Vos [succès](../le-serveur/succes.md) par mode |
 | `/playtime` | `/tempsdejeu` | Votre temps de jeu et vos paliers |
