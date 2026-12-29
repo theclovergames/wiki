@@ -22,6 +22,7 @@ Perdu ? `/help` en jeu donne l'aide contextuelle par catégories, et `/rules` ra
 | `/discord` | | Lien vers le Discord |
 | `/site` | | Lien vers le site |
 | `/annonces` | `/announcements`, `/ann` | Active ou coupe les annonces automatiques du chat, pour vous seul |
+| `/langue` | `/language`, `/lang` | Choisit la langue du serveur. `auto` suit celle de votre Minecraft. La même carte est dans les réglages de votre menu Profil |
 | `/lier` | `/link` | Affiche un code pour lier votre compte au site et à Discord |
 | `/lier annuler` | | Invalide le code en cours |
 | `/report <joueur> <raison>` | `/signaler` | Signale un joueur au staff |
@@ -162,7 +163,7 @@ Chaque emblème y affiche le cosmétique réellement équipé : clic gauche pour
 Les **signatures** n'apparaissent pas dans cet écran : elles se jouent, elles ne s'équipent pas, il n'y a donc rien à retirer.
 {% endhint %}
 
-Vos cosmétiques s'activent **dans tous les mondes du réseau**. Deux exceptions : le Practice les suspend pendant un match, pour ne pas fausser un duel.
+Vos cosmétiques s'activent **sur tout le réseau**, mais jamais en combat : en PvPSoup et en SkyPvP, ils ne fonctionnent qu'en safezone, et le Practice et le BedWars les suspendent pendant un match.
 
 Chaque jouet a son propre **temps de recharge**, cinq secondes en général. Pendant ce délai, l'objet affiche le balayage habituel d'une perle de l'Ender et une activation est refusée avec `Recharge : Xs` en barre d'action.
 
@@ -171,6 +172,7 @@ Chaque jouet a son propre **temps de recharge**, cinq secondes en général. Pen
 | Commande | Effet |
 | --- | --- |
 | `/pvpsoup` | Menu principal du mode |
+| `/pvpsoup kits` | Choix du kit |
 | `/pvpsoup spawn` | Retour à la safezone (5 s de canalisation) |
 | `/pvpsoup stats [joueur]` | Statistiques |
 | `/pvpsoup top [métrique] [page]` | Classements |
@@ -201,6 +203,25 @@ Tous les détails sont sur [PvPSoup](../jouer/pvpsoup.md).
 {% endhint %}
 
 Tous les détails sont sur [Créatif](../jouer/creatif.md).
+
+## Survie
+
+{% hint style="info" %}
+Mode **pas encore ouvert**. Ces commandes n'y fonctionneront qu'à partir de l'ouverture. Voir [Survie](../jouer/survie.md).
+{% endhint %}
+
+| Commande | Alias | Effet |
+| --- | --- | --- |
+| `/survie` | | Menu du mode : mondes, lieux du spawn, comptoir |
+| `/rtp` | `/wild` | Téléportation à un endroit tiré au hasard du monde principal |
+| `/claim` | `/terrain` | Protège le terrain où vous êtes |
+| `/claim info` | | À qui appartient ce terrain |
+| `/claim liste` | | Où sont vos terrains, et vos invités |
+| `/claim confiance <joueur>` | | Invite un joueur sur tous vos terrains |
+| `/claim retirer <joueur>` | | Retire cette invitation |
+| `/claim liberer` | | Rend le terrain où vous êtes |
+| `/chronique` | | Vos progrès, vos titres et les Premiers du serveur |
+| `/etal comptoir` | | Vous emmène au comptoir, pour acheter et vendre |
 
 ## ☁️ SkyPvP
 

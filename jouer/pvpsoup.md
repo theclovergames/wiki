@@ -12,23 +12,37 @@ Le combat utilise le profil **1.8** : enchaînements, timing de frappe et gestio
 **Pour y accéder :** depuis le lobby, **clic droit sur la boussole** de votre barre, puis PvPSoup dans le sélecteur de serveurs. Les commandes `/pvpsoup` ci-dessous ne fonctionnent qu'une fois sur le mode.
 {% endhint %}
 
+## 🧭 Votre barre au spawn
+
+| Emplacement | Objet | Ce qu'il ouvre |
+| :---------: | ----- | -------------- |
+| 1 | **Choisir un kit** | Le menu des kits |
+| 2 | **Mon profil** | Vos statistiques et votre niveau PvPSoup |
+| 3 | **Classements** | Le top 10 du mode |
+| 4 | **PvPSoup** | Le menu principal : saison, passe et règles |
+| 5 | **Votre gadget** | Celui que vous avez équipé avec `/gadget`. Un clic droit le lance |
+| 7 | **Lobby principal** | Le retour au lobby, après un second clic pour confirmer |
+| 8 | **Boutique** | La boutique du réseau |
+| 9 | **Serveurs** | Les autres modes de jeu |
+
+Elle laisse la place à votre kit dès que vous l'équipez, et revient à chaque retour au spawn.
+
+Dans le spawn, le **puits** central mène à la warzone. Les panneaux **Kits** et **Mon profil** encadrent le puits, le podium et les classements sont au fond, les règles à droite de votre arrivée.
+
 ## 🗺️ Les deux zones
 
 | Zone         | Ce qui s'y passe                                             |
 | ------------ | ------------------------------------------------------------ |
-| **Safezone** | Aucun combat possible. Vous choisissez et équipez votre kit. |
-| **Warzone**  | Tout le reste du monde. Combat libre.                        |
+| **Safezone** | Aucun combat possible. Vous choisissez et équipez votre kit, et vos cosmétiques fonctionnent. |
+| **Warzone**  | Tout le reste du monde. Combat libre, sans cosmétiques. |
 
-Pour passer en warzone, il faut **avoir équipé un kit**. Sans kit, le passage est refusé avec la raison affichée.
+Pour passer en warzone, il faut **avoir équipé un kit**, puis sauter dans le puits. Si vous sautez sans kit, vous revenez au spawn et le menu des kits s'ouvre.
 
 ### Le tag de combat
 
 Infliger ou recevoir des dégâts vous place **en combat pendant 10 secondes**.
 
-Pendant ce tag, vous ne pouvez ni rentrer en safezone, ni quitter le monde. Une fois expiré, deux options :
-
-* revenir physiquement dans la safezone ;
-* utiliser `/pvpsoup spawn`, qui canalise le retour pendant **5 secondes**.
+Pendant ce tag, vous ne pouvez ni rentrer en safezone, ni quitter le monde. Une fois expiré, utilisez `/pvpsoup spawn`, qui canalise le retour pendant **5 secondes**.
 
 {% hint style="danger" %}
 **Se déconnecter pendant le tag compte comme une mort**, et l'élimination est attribuée à votre dernier attaquant. Le _combat log_ ne sauve rien.
@@ -63,7 +77,7 @@ Aucun kit ne se vend et aucun grade n'en débloque. Le seul moyen d'y accéder e
 
 ### Choisir et arranger son kit
 
-Le **coffre au premier emplacement** de votre barre ouvre le menu des kits.
+Le **coffre au premier emplacement** de votre barre, le panneau **Kits** du spawn et `/pvpsoup kits` ouvrent le même menu.
 
 | Action           | Effet                          |
 | ---------------- | ------------------------------ |
@@ -159,15 +173,14 @@ Trois statues forment le **podium** du top kills all-time, avec les élimination
 
 Un clic sur une statue ouvre le top 10, avec cinq onglets : **Kills**, **K/D**, **Assists**, **Meilleure série** et **Primes**.
 
-Un panneau `Top 10` est également affiché en jeu. Les classements se rafraîchissent toutes les cinq minutes.
-
-Deux tableaux muraux s'ajoutent au podium : **Top Morts** et **Top Temps de jeu**. Le premier se lit avec humour, le second récompense la simple présence.
+Trois tableaux complètent le podium : **Top Kills** et **Top Morts** sur le mur du fond, **Top Temps de jeu** à gauche de votre arrivée. Le deuxième se lit avec humour, le dernier récompense la simple présence. Votre propre score figure sous chacun. Les classements se rafraîchissent toutes les cinq minutes.
 
 ## ⌨️ Commandes
 
 | Commande                         | Effet                                          |
 | -------------------------------- | ---------------------------------------------- |
 | `/pvpsoup`                       | Menu principal                                 |
+| `/pvpsoup kits`                  | Menu des kits                                  |
 | `/pvpsoup spawn`                 | Retour à la safezone (5 s de canalisation)     |
 | `/pvpsoup stats [joueur]`        | Vos statistiques, ou celles d'un autre joueur  |
 | `/pvpsoup top [métrique] [page]` | Classements                                    |
@@ -176,6 +189,7 @@ Deux tableaux muraux s'ajoutent au podium : **Top Morts** et **Top Temps de jeu*
 
 ## 💡 Bon à savoir
 
+* `/home`, `/warp`, `/tpa`, `/ec`, `/craft`, `/anvil` et `/near` sont désactivés sur ce mode : rien ne vous dépose en pleine arène et rien ne sort de votre kit.
 * **Les groupes ne protègent pas** : ici c'est chacun pour soi, et deux membres d'un même groupe peuvent parfaitement se combattre.
 * La zone affichée sur votre tableau latéral reflète toujours votre position réelle, ni une téléportation ni une permission ne peut la désynchroniser.
 * **Le vide ne pardonne pas en warzone.** Le filet de sécurité qui rattrape les chutes ailleurs sur le réseau est désactivé pendant un combat : tomber vous tue, sinon la chute serait une échappatoire gratuite. Une chute depuis la safezone, elle, vous rattrape toujours.
