@@ -4,77 +4,78 @@ structure:
   summary: SUMMARY.md
 
 redirects:
-  wiki/bienvenue: README.md
-  wiki/table-des-matieres: README.md
-  wiki/regles: le-serveur/reglement.md
-  wiki/economies: le-serveur/credits-economie.md
-  wiki/rangs: le-serveur/rangs-et-grades.md
-  wiki/votes: le-serveur/votes-et-recompenses.md
-  wiki/jeux-et-commandes: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/evenements: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/evenements/donjons: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/evenements/pvpswap: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/evenements/mineral-contest: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/evenements/chasse-au-coffre: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/evenements/uhc: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/evenements/koth: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/thelab: jouer/modes-de-jeu.md
+  # Sans « wiki/ » : GitBook le retire des anciennes adresses avant de chercher ici.
+  bienvenue: README.md
+  table-des-matieres: README.md
+  regles: le-serveur/reglement.md
+  economies: le-serveur/credits-economie.md
+  rangs: le-serveur/rangs-et-grades.md
+  votes: le-serveur/votes-et-recompenses.md
+  jeux-et-commandes: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu: jouer/modes-de-jeu.md
+  jeux-et-commandes/evenements: jouer/modes-de-jeu.md
+  jeux-et-commandes/evenements/donjons: jouer/modes-de-jeu.md
+  jeux-et-commandes/evenements/pvpswap: jouer/modes-de-jeu.md
+  jeux-et-commandes/evenements/mineral-contest: jouer/modes-de-jeu.md
+  jeux-et-commandes/evenements/chasse-au-coffre: jouer/modes-de-jeu.md
+  jeux-et-commandes/evenements/uhc: jouer/modes-de-jeu.md
+  jeux-et-commandes/evenements/koth: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/thelab: jouer/modes-de-jeu.md
 
   # Practice — tout converge vers la page unique
-  wiki/jeux-et-commandes/modes-de-jeu/practice: jouer/practice.md
-  wiki/jeux-et-commandes/modes-de-jeu/practice/regles: le-serveur/reglement.md
-  wiki/jeux-et-commandes/modes-de-jeu/practice/commandes: jouer/practice.md
-  wiki/jeux-et-commandes/modes-de-jeu/practice/bots: jouer/practice.md
-  wiki/jeux-et-commandes/modes-de-jeu/practice/divisions: jouer/practice.md
-  wiki/jeux-et-commandes/modes-de-jeu/practice/classements: jouer/practice.md
+  jeux-et-commandes/modes-de-jeu/practice: jouer/practice.md
+  jeux-et-commandes/modes-de-jeu/practice/regles: le-serveur/reglement.md
+  jeux-et-commandes/modes-de-jeu/practice/commandes: jouer/practice.md
+  jeux-et-commandes/modes-de-jeu/practice/bots: jouer/practice.md
+  jeux-et-commandes/modes-de-jeu/practice/divisions: jouer/practice.md
+  jeux-et-commandes/modes-de-jeu/practice/classements: jouer/practice.md
 
   # Survie — non disponible, renvoi vers l'état des modes
-  wiki/jeux-et-commandes/modes-de-jeu/survie: jouer/survie.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/regles: le-serveur/reglement.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/commandes: reference/commandes.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/mondes: jouer/survie.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/donjons: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/caisses: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/encheres: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/coffre-de-vente: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/marche-noir: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/quetes: reference/commandes.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/niveaux: reference/commandes.md
+  jeux-et-commandes/modes-de-jeu/survie: jouer/survie.md
+  jeux-et-commandes/modes-de-jeu/survie/regles: le-serveur/reglement.md
+  jeux-et-commandes/modes-de-jeu/survie/commandes: reference/commandes.md
+  jeux-et-commandes/modes-de-jeu/survie/mondes: jouer/survie.md
+  jeux-et-commandes/modes-de-jeu/survie/donjons: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/survie/caisses: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/survie/encheres: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/survie/coffre-de-vente: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/survie/marche-noir: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/survie/quetes: reference/commandes.md
+  jeux-et-commandes/modes-de-jeu/survie/niveaux: reference/commandes.md
 
   # SkyPvP — mode disponible, page dédiée
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp: jouer/skypvp.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/regles: le-serveur/reglement.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/commandes: jouer/skypvp.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/kits: jouer/skypvp.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/coffres: jouer/skypvp.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/coins: le-serveur/credits-economie.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/trainee-de-particules: jouer/skypvp.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/arenes: jouer/skypvp.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/encheres: jouer/skypvp.md
-  wiki/jeux-et-commandes/modes-de-jeu/skypvp/niveaux: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp/regles: le-serveur/reglement.md
+  jeux-et-commandes/modes-de-jeu/skypvp/commandes: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp/kits: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp/coffres: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp/coins: le-serveur/credits-economie.md
+  jeux-et-commandes/modes-de-jeu/skypvp/trainee-de-particules: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp/arenes: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp/encheres: jouer/skypvp.md
+  jeux-et-commandes/modes-de-jeu/skypvp/niveaux: jouer/skypvp.md
 
   # PvPSoup — mode disponible, page dédiée
-  wiki/jeux-et-commandes/modes-de-jeu/pvpsoup: jouer/pvpsoup.md
-  wiki/jeux-et-commandes/modes-de-jeu/pvpsoup/regles: le-serveur/reglement.md
-  wiki/jeux-et-commandes/modes-de-jeu/pvpsoup/commandes: jouer/pvpsoup.md
-  wiki/jeux-et-commandes/modes-de-jeu/pvpsoup/niveaux: jouer/pvpsoup.md
-  wiki/jeux-et-commandes/modes-de-jeu/pvpsoup/kits: jouer/pvpsoup.md
+  jeux-et-commandes/modes-de-jeu/pvpsoup: jouer/pvpsoup.md
+  jeux-et-commandes/modes-de-jeu/pvpsoup/regles: le-serveur/reglement.md
+  jeux-et-commandes/modes-de-jeu/pvpsoup/commandes: jouer/pvpsoup.md
+  jeux-et-commandes/modes-de-jeu/pvpsoup/niveaux: jouer/pvpsoup.md
+  jeux-et-commandes/modes-de-jeu/pvpsoup/kits: jouer/pvpsoup.md
 
   # BedWars — page dédiée, mode en cours de création
-  wiki/jeux-et-commandes/modes-de-jeu/bedwars: jouer/bedwars.md
-  wiki/jeux-et-commandes/modes-de-jeu/bedwars/regles: le-serveur/reglement.md
-  wiki/jeux-et-commandes/modes-de-jeu/bedwars/commandes: jouer/bedwars.md
-  wiki/jeux-et-commandes/modes-de-jeu/bedwars/cosmetiques: jouer/bedwars.md
-  wiki/jeux-et-commandes/modes-de-jeu/bedwars/niveaux: jouer/bedwars.md
+  jeux-et-commandes/modes-de-jeu/bedwars: jouer/bedwars.md
+  jeux-et-commandes/modes-de-jeu/bedwars/regles: le-serveur/reglement.md
+  jeux-et-commandes/modes-de-jeu/bedwars/commandes: jouer/bedwars.md
+  jeux-et-commandes/modes-de-jeu/bedwars/cosmetiques: jouer/bedwars.md
+  jeux-et-commandes/modes-de-jeu/bedwars/niveaux: jouer/bedwars.md
 
   # SkyWars
-  wiki/jeux-et-commandes/modes-de-jeu/skywars: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/skywars/regles: le-serveur/reglement.md
-  wiki/jeux-et-commandes/modes-de-jeu/skywars/commandes: reference/commandes.md
-  wiki/jeux-et-commandes/modes-de-jeu/skywars/cosmetiques: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/skywars: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/skywars/regles: le-serveur/reglement.md
+  jeux-et-commandes/modes-de-jeu/skywars/commandes: reference/commandes.md
+  jeux-et-commandes/modes-de-jeu/skywars/cosmetiques: jouer/modes-de-jeu.md
 
   # Murder
-  wiki/jeux-et-commandes/modes-de-jeu/murder: jouer/modes-de-jeu.md
-  wiki/jeux-et-commandes/modes-de-jeu/murder/regles: le-serveur/reglement.md
-  wiki/jeux-et-commandes/modes-de-jeu/murder/cosmetiques: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/murder: jouer/modes-de-jeu.md
+  jeux-et-commandes/modes-de-jeu/murder/regles: le-serveur/reglement.md
+  jeux-et-commandes/modes-de-jeu/murder/cosmetiques: jouer/modes-de-jeu.md
