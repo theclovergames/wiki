@@ -30,10 +30,10 @@ redirects:
   wiki/jeux-et-commandes/modes-de-jeu/practice/classements: jouer/practice.md
 
   # Survie — non disponible, renvoi vers l'état des modes
-  wiki/jeux-et-commandes/modes-de-jeu/survie: jouer/modes-de-jeu.md
+  wiki/jeux-et-commandes/modes-de-jeu/survie: jouer/survie.md
   wiki/jeux-et-commandes/modes-de-jeu/survie/regles: le-serveur/reglement.md
   wiki/jeux-et-commandes/modes-de-jeu/survie/commandes: reference/commandes.md
-  wiki/jeux-et-commandes/modes-de-jeu/survie/mondes: jouer/modes-de-jeu.md
+  wiki/jeux-et-commandes/modes-de-jeu/survie/mondes: jouer/survie.md
   wiki/jeux-et-commandes/modes-de-jeu/survie/donjons: jouer/modes-de-jeu.md
   wiki/jeux-et-commandes/modes-de-jeu/survie/caisses: jouer/modes-de-jeu.md
   wiki/jeux-et-commandes/modes-de-jeu/survie/encheres: jouer/modes-de-jeu.md

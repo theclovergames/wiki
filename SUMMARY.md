@@ -13,6 +13,7 @@
 * [SkyPvP](jouer/skypvp.md)
 * [BedWars](jouer/bedwars.md)
 * [Créatif](jouer/creatif.md)
+* [Survie](jouer/survie.md)
 
 ## Progression et achats
 

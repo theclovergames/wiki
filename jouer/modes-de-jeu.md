@@ -28,14 +28,14 @@ Tout est accessible dès votre première connexion. Aucun mode ne demande d'acha
 
 Ces modes sont au programme, sans date annoncée.
 
-| Mode    |
-| ------- |
-| Survie  |
-| SkyWars |
-| Murder  |
-| TheLab  |
+| Mode                  |
+| --------------------- |
+| [Survie](survie.md)   |
+| SkyWars               |
+| Murder                |
+| TheLab                |
 
-La **Survie** est le prochain grand chantier, et elle deviendra le mode central du réseau. Sa promesse tient en une phrase : _tout se régénère, sauf ce que vous avez bâti._ Le monde ressource, le nether et l'end repoussent en boucle ; le monde principal, lui, ne sera **jamais réinitialisé** : pas de saison, pas de remise à zéro, pas de nouvelle carte. Vous y trouverez des métiers, des donjons par paliers, des claims et une économie entre joueurs.
+La **Survie** est le prochain mode à ouvrir, et elle deviendra le mode central du réseau. Le monde principal n'y sera **jamais réinitialisé** : pas de saison, pas de remise à zéro. Les autres mondes repartent à neuf régulièrement, et la Chronique retient le premier joueur à réussir chaque progrès de Minecraft. Sa [page](survie.md) présente ce qui est prêt.
 
 {% hint style="info" %}
 Nous préférons annoncer un mode comme _prévu_ plutôt que publier des règles pour un mode qui n'existe pas encore. Les dates sont communiquées sur le [Discord](https://discord.gg/theclovergames) quand elles sont tenables.
