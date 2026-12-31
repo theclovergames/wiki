@@ -113,7 +113,14 @@ Côté BedWars, `/bw cosmetics` devient une **armoire** : il équipe ce que vous
 
 ### Les clés de caisse
 
-Les clés se gagnent en jouant, par exemple avec les paliers de niveau, les votes, la pêche et la piste gratuite du passe. Les anciennes clés restent utilisables. Aucune clé n’est vendue dans la boutique.
+Les clés se gagnent en jouant, par exemple avec les paliers de niveau, les votes, la pêche et la piste gratuite du passe. Les anciennes clés restent utilisables. Vous pouvez aussi acheter quatre de ces clés dans la [boutique du site](https://clovergames.fr/shop), en euros, en crédits ou en pièces.
+
+| Clé | En euros | En crédits | En pièces |
+| --- | ---: | ---: | ---: |
+| Clé commune | 3,50 € | 350 | 35 000 |
+| Clé peu commune | 7,00 € | 700 | 70 000 |
+| Clé rare | 15,00 € | 1 500 | 150 000 |
+| Clé légendaire | 30,00 € | 3 000 | 300 000 |
 
 Ouvrez `/gadget crates` pour voir votre stock et les chances de chaque lot. Les caisses proposent des cosmétiques ou des familiers qui manquent à votre collection. Elles ne distribuent plus de pièces, d’XP ni d’autres clés.
 
